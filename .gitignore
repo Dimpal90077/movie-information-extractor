@@ -1,0 +1,11 @@
+# virtual environment
+.venv/
+
+# environment variables (API keys)
+.env
+
+# cache files
+__pycache__/
+
+# streamlit
+.streamlit/
